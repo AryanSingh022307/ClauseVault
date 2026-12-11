@@ -1,0 +1,6 @@
+{
+  "name": "ClauseVault",
+  "description": "Enterprise Policy & Contract Q&A RAG workspace with page-level PDF extraction, semantic embeddings, verified metadata citations, and hallucination evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
